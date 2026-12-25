@@ -1,15 +1,15 @@
 # Run Master 3D Pro
 
-Ei game ta ekta advanced 3D endless runner game. Player 3 lane-e douray, samne choto-boro train, barrier ar obstacle ashe. Jump, slide ar lane change kore bachte hoy, coin collect korle score bare. Siri diye boro train-er chade uthe dourano jay. Magnet nile ashepasher coin nije nije player-er kache chole ashe. Character change, power-up, mission ar daily reward-o ache.
+এই গেমটা একটা উন্নত 3D এন্ডলেস রানার গেম। খেলোয়াড় ৩ লেনে দৌড়ায়, সামনে ছোট-বড় ট্রেন, বাধা আর প্রতিবন্ধক আসে। লাফ, স্লাইড আর লেন বদল করে বাঁচতে হয়, কয়েন সংগ্রহ করলে স্কোর বাড়ে। সিঁড়ি দিয়ে বড় ট্রেনের ছাদে উঠে দৌড়ানো যায়। ম্যাগনেট নিলে আশপাশের কয়েন নিজে নিজে খেলোয়াড়ের কাছে চলে আসে। চরিত্র বদল, পাওয়ার-আপ, মিশন আর দৈনিক পুরস্কারও আছে।
 
-## Kivabe Khelba
+## কীভাবে খেলবে
 
-- Lane change: Left / Right arrow ba A / D, mobile-e swipe
-- Jump: Up arrow / W / Space, mobile-e swipe up
-- Slide: Down arrow / S, mobile-e swipe down
-- Pause: P ba Esc
+- লেন বদল: বাম / ডান তীর বা A / D, মোবাইলে সোয়াইপ
+- লাফ: উপরের তীর / W / Space, মোবাইলে উপরে সোয়াইপ
+- স্লাইড: নিচের তীর / S, মোবাইলে নিচে সোয়াইপ
+- থামানো: P বা Esc
 
-## Tech
+## প্রযুক্তি
 
 - HTML5 + CSS3
 - JavaScript
