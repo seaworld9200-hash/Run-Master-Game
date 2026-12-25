@@ -1,63 +1,44 @@
-# 🏃‍♂️ Run Master (3D Endless Runner)
+# Run Master 3D Pro
 
-**Run Master** is a fast-paced, 3D endless runner web game built with **HTML5**, **CSS3**, **Vanilla JavaScript**, and **Three.js**. Dodge obstacles, collect coins, unlock outfits, upgrade power-ups, and travel across dynamic 3D worlds right in your browser!
+An advanced 3D endless runner game built with Three.js — original code and art inspired by classic lane-runner games. Dodge obstacles, jump, slide, switch lanes, collect coins and keys, grab power-ups (magnet, super sneakers, hoverboard), complete missions, claim daily rewards, and survive as the speed keeps increasing!
 
----
+## How to Play
 
-## ✨ Features
+| Action | Keyboard | Mobile |
+| --- | --- | --- |
+| Switch lane | ⬅️ ➡️ or A / D | Swipe left / right, or tap buttons |
+| Jump | ⬆️ / W / Space | Swipe up |
+| Slide | ⬇️ / S | Swipe down |
+| Pause | P or Esc | Pause button |
+| Sound on/off | M | Sound button |
 
-- **4 Exciting Game Modes:**
-  - **Endless:** Run as far as possible while the speed continuously increases.
-  - **Mission:** Complete progressive coin-collection goals with increasing difficulty.
-  - **Daily Challenge:** A fresh daily coin target with bonus rewards once per day.
-  - **Time Challenge:** Collect as many coins as you can within 60 seconds.
-- **6 Dynamic 3D Environments:** Automatically transitions through *City, Forest, Desert, Night City, Futuristic City,* and *Snow World* as you level up and cover distance.
-- **Power-Ups & Upgrades:** Collect and upgrade **Magnet**, **Shield**, **Super Jump**, **Speed Boost**, and **2x Coins**.
-- **Character Customization:** Unlock and wear 5 different outfits (*Original Black Suit, Casual, Sports, Futuristic,* and *Winter*).
-- **Progression & Local Save:** Track your XP, Player Level, Missions, Daily Login Rewards, and Top 5 High Scores automatically via `localStorage`.
-- **Synthesized Web Audio:** Built-in retro sound effects and background rhythm using the Web Audio API (no external audio files needed).
-- **Cross-Platform Controls:** Supports Keyboard, Touch Swipes, and optional On-Screen Touch Buttons.
+- **Barriers & cones** — jump over them.
+- **Overhead bars** — slide under them.
+- **Tall blocks** — dodge them by switching lanes.
+- **Coins** give bonus points. Every 25 coins restores a life (max 3).
+- You have **3 lives**. The game gets faster the longer you survive.
+- **Character selection:** choose from 4 runner characters (Nova, Blaze, Volt, Mint) on the start screen before playing.
+- **Power-ups:** magnet, shield, hoverboard, super sneakers, jetpack, and keys (use a key to revive after game over).
+- **Missions & daily rewards:** complete 5 missions and claim 7-day daily rewards for coins and keys.
+- Note: best score, wallet, and character choice are kept for the current session.
 
----
+## Run Locally
 
-## 🎮 How to Play
+No build step needed. Just open the HTML file in any modern browser.
+It is a single self-contained file (Three.js is included, with CDN fallback).
 
-| Action | Keyboard | Mobile / Touch |
-| :--- | :--- | :--- |
-| **Move Left** | `Left Arrow` or `A` | Swipe Left / On-Screen `◀` |
-| **Move Right** | `Right Arrow` or `D` | Swipe Right / On-Screen `▶` |
-| **Jump** | `Up Arrow`, `W`, or `Space` | Swipe Up / On-Screen `▲` |
-| **Slide / Fast Drop** | `Down Arrow` or `S` | Swipe Down / On-Screen `▼` |
-| **Pause / Resume** | `Esc` | Top-right `II` button |
+## Put It on GitHub Pages
 
----
+1. Create a new repository on GitHub (for example `run-master-3d-pro`).
+2. Rename `run-master-3d-pro.html` to `index.html` and upload it (and this `README.md`) to the repository root.
+3. Go to **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)` folder, then save.
+5. After a minute, your game will be live at:
+   `https://<your-username>.github.io/run-master-3d-pro/`
 
-## 🚀 Getting Started
+## Tech
 
-Since the entire game is self-contained in a single HTML file, no build tools or installations are required:
-
-1. **Clone or Download** this repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. Open `index.html` in any modern web browser (Chrome, Edge, Firefox, Safari).
-
-### 🌐 Deploy on GitHub Pages
-1. Go to your repository **Settings** > **Pages**.
-2. Under **Branch**, select `main` and `/ (root)`, then click **Save**.
-3. Your live game link will be ready in a minute!
-
----
-
-## 🛠️ Built With
-
-- **HTML5 & CSS3** (Responsive HUD, Safe-Area Insets, Flexbox)
-- **JavaScript (ES6+)** (Game Loop, Collision Detection, LocalStorage Save System)
-- **[Three.js (r128)](https://threejs.org)** (3D Rendering, Lighting, Procedural Character & Obstacles)
-- **Web Audio API** (Procedural Sound Effects & Music)
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
+- HTML5 + CSS3
+- JavaScript
+- [Three.js](https://threejs.org/) (CDN)
+- WebAudio API for sound effects (no audio files needed)
