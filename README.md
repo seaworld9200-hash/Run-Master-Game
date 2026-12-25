@@ -1,15 +1,15 @@
 # Run Master 3D Pro
 
-এই গেমটা একটা উন্নত 3D এন্ডলেস রানার গেম। খেলোয়াড় ৩ লেনে দৌড়ায়, সামনে ছোট-বড় ট্রেন, বাধা আর প্রতিবন্ধক আসে। লাফ, স্লাইড আর লেন বদল করে বাঁচতে হয়, কয়েন সংগ্রহ করলে স্কোর বাড়ে। সিঁড়ি দিয়ে বড় ট্রেনের ছাদে উঠে দৌড়ানো যায়। ম্যাগনেট নিলে আশপাশের কয়েন নিজে নিজে খেলোয়াড়ের কাছে চলে আসে। চরিত্র বদল, পাওয়ার-আপ, মিশন আর দৈনিক পুরস্কারও আছে।
+This game is an advanced 3D endless runner game. The player runs in 3 lanes, with small and big trains, barriers and obstacles ahead. Jump, slide and switch lanes to survive, and collecting coins increases your score. Climb the stairs onto the big train roof and run on top. Pick up the magnet and nearby coins fly to the player automatically. Character change, power-ups, missions and daily rewards are included.
 
-## কীভাবে খেলবে
+## How to Play
 
-- লেন বদল: বাম / ডান তীর বা A / D, মোবাইলে সোয়াইপ
-- লাফ: উপরের তীর / W / Space, মোবাইলে উপরে সোয়াইপ
-- স্লাইড: নিচের তীর / S, মোবাইলে নিচে সোয়াইপ
-- থামানো: P বা Esc
+- Switch lane: Left / Right arrow or A / D, swipe on mobile
+- Jump: Up arrow / W / Space, swipe up on mobile
+- Slide: Down arrow / S, swipe down on mobile
+- Pause: P or Esc
 
-## প্রযুক্তি
+## Tech
 
 - HTML5 + CSS3
 - JavaScript
